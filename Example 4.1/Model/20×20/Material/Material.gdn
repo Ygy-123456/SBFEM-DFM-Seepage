@@ -1,0 +1,19 @@
+
+seepage model=1
+code=1
+name=matrix
+kx=1
+ky=1
+kz=1
+cs=0
+cd=1
+end seepage model
+
+seepage model=1001
+code=1001
+name=fracture
+b=0.01
+k=1
+cs=0
+custom options=0
+end seepage model
