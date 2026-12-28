@@ -1,0 +1,518 @@
+curve
+code=1
+name=c1
+point=1
+0 100
+end curve
+boundary=2
+code=1
+name=b1
+Check_Water_Level=0
+boundary curve=1
+Object=1
+1641
+end boundary
+curve
+code=2
+name=c2
+point=1
+0 104.10389917612451
+end curve
+boundary=2
+code=2
+name=b2
+Check_Water_Level=0
+boundary curve=2
+Object=1
+1642
+end boundary
+curve
+code=3
+name=c3
+point=1
+0 100
+end curve
+boundary=2
+code=3
+name=b3
+Check_Water_Level=0
+boundary curve=3
+Object=1
+1673
+end boundary
+curve
+code=4
+name=c4
+point=1
+0 103.96247670986304
+end curve
+boundary=2
+code=4
+name=b4
+Check_Water_Level=0
+boundary curve=4
+Object=1
+1674
+end boundary
+curve
+code=5
+name=c5
+point=1
+0 100.02929257974915
+end curve
+boundary=2
+code=5
+name=b5
+Check_Water_Level=0
+boundary curve=5
+Object=1
+1675
+end boundary
+curve
+code=6
+name=c6
+point=1
+0 104.03124854392468
+end curve
+boundary=2
+code=6
+name=b6
+Check_Water_Level=0
+boundary curve=6
+Object=1
+1677
+end boundary
+curve
+code=7
+name=c7
+point=1
+0 142.73126025753686
+end curve
+boundary=2
+code=7
+name=b7
+Check_Water_Level=0
+boundary curve=7
+Object=1
+1691
+end boundary
+curve
+code=8
+name=c8
+point=1
+0 150
+end curve
+boundary=2
+code=8
+name=b8
+Check_Water_Level=0
+boundary curve=8
+Object=1
+1692
+end boundary
+curve
+code=9
+name=c9
+point=1
+0 135.91589943476311
+end curve
+boundary=2
+code=9
+name=b9
+Check_Water_Level=0
+boundary curve=9
+Object=1
+1693
+end boundary
+curve
+code=10
+name=c10
+point=1
+0 129.18729500519999
+end curve
+boundary=2
+code=10
+name=b10
+Check_Water_Level=0
+boundary curve=10
+Object=1
+1694
+end boundary
+curve
+code=11
+name=c11
+point=1
+0 122.67174254617544
+end curve
+boundary=2
+code=11
+name=b11
+Check_Water_Level=0
+boundary curve=11
+Object=1
+1695
+end boundary
+curve
+code=12
+name=c12
+point=1
+0 116.40971104439996
+end curve
+boundary=2
+code=12
+name=b12
+Check_Water_Level=0
+boundary curve=12
+Object=1
+1696
+end boundary
+curve
+code=13
+name=c13
+point=1
+0 110.42172559532469
+end curve
+boundary=2
+code=13
+name=b13
+Check_Water_Level=0
+boundary curve=13
+Object=1
+1697
+end boundary
+curve
+code=14
+name=c14
+point=1
+0 103.81740633317531
+end curve
+boundary=2
+code=14
+name=b14
+Check_Water_Level=0
+boundary curve=14
+Object=1
+1698
+end boundary
+curve
+code=15
+name=c15
+point=1
+0 100.00459307851224
+end curve
+boundary=2
+code=15
+name=b15
+Check_Water_Level=0
+boundary curve=15
+Object=1
+1699
+end boundary
+curve
+code=16
+name=c16
+point=1
+0 110.13490618446303
+end curve
+boundary=2
+code=16
+name=b16
+Check_Water_Level=0
+boundary curve=16
+Object=1
+1700
+end boundary
+curve
+code=17
+name=c17
+point=1
+0 115.92418872877533
+end curve
+boundary=2
+code=17
+name=b17
+Check_Water_Level=0
+boundary curve=17
+Object=1
+1701
+end boundary
+curve
+code=18
+name=c18
+point=1
+0 121.93409053570008
+end curve
+boundary=2
+code=18
+name=b18
+Check_Water_Level=0
+boundary curve=18
+Object=1
+1702
+end boundary
+curve
+code=19
+name=c19
+point=1
+0 128.06319323039997
+end curve
+boundary=2
+code=19
+name=b19
+Check_Water_Level=0
+boundary curve=19
+Object=1
+1703
+end boundary
+curve
+code=20
+name=c20
+point=1
+0 134.2515236787001
+end curve
+boundary=2
+code=20
+name=b20
+Check_Water_Level=0
+boundary curve=20
+Object=1
+1704
+end boundary
+curve
+code=21
+name=c21
+point=1
+0 140.5623834476246
+end curve
+boundary=2
+code=21
+name=b21
+Check_Water_Level=0
+boundary curve=21
+Object=1
+1705
+end boundary
+curve
+code=22
+name=c22
+point=1
+0 146.31332967162462
+end curve
+boundary=2
+code=22
+name=b22
+Check_Water_Level=0
+boundary curve=22
+Object=1
+1707
+end boundary
+curve
+code=23
+name=c23
+point=1
+0 140.52942115406313
+end curve
+boundary=2
+code=23
+name=b23
+Check_Water_Level=0
+boundary curve=23
+Object=1
+1709
+end boundary
+curve
+code=24
+name=c24
+point=1
+0 146.06214815797534
+end curve
+boundary=2
+code=24
+name=b24
+Check_Water_Level=0
+boundary curve=24
+Object=1
+1710
+end boundary
+curve
+code=25
+name=c25
+point=1
+0 134.20738089886299
+end curve
+boundary=2
+code=25
+name=b25
+Check_Water_Level=0
+boundary curve=25
+Object=1
+1711
+end boundary
+curve
+code=26
+name=c26
+point=1
+0 128.05403695216296
+end curve
+boundary=2
+code=26
+name=b26
+Check_Water_Level=0
+boundary curve=26
+Object=1
+1712
+end boundary
+curve
+code=27
+name=c27
+point=1
+0 121.97172966422454
+end curve
+boundary=2
+code=27
+name=b27
+Check_Water_Level=0
+boundary curve=27
+Object=1
+1713
+end boundary
+curve
+code=28
+name=c28
+point=1
+0 116.01097471089997
+end curve
+boundary=2
+code=28
+name=b28
+Check_Water_Level=0
+boundary curve=28
+Object=1
+1714
+end boundary
+curve
+code=29
+name=c29
+point=1
+0 110.23523510832456
+end curve
+boundary=2
+code=29
+name=b29
+Check_Water_Level=0
+boundary curve=29
+Object=1
+1715
+end boundary
+curve
+code=30
+name=c30
+point=1
+0 110.37942874134933
+end curve
+boundary=2
+code=30
+name=b30
+Check_Water_Level=0
+boundary curve=30
+Object=1
+1716
+end boundary
+curve
+code=31
+name=c31
+point=1
+0 116.34555252164932
+end curve
+boundary=2
+code=31
+name=b31
+Check_Water_Level=0
+boundary curve=31
+Object=1
+1717
+end boundary
+curve
+code=32
+name=c32
+point=1
+0 122.61480732586301
+end curve
+boundary=2
+code=32
+name=b32
+Check_Water_Level=0
+boundary curve=32
+Object=1
+1718
+end boundary
+curve
+code=33
+name=c33
+point=1
+0 129.13839063320006
+end curve
+boundary=2
+code=33
+name=b33
+Check_Water_Level=0
+boundary curve=33
+Object=1
+1719
+end boundary
+curve
+code=34
+name=c34
+point=1
+0 135.87863105174915
+end curve
+boundary=2
+code=34
+name=b34
+Check_Water_Level=0
+boundary curve=34
+Object=1
+1720
+end boundary
+curve
+code=35
+name=c35
+point=1
+0 142.70882072236304
+end curve
+boundary=2
+code=35
+name=b35
+Check_Water_Level=0
+boundary curve=35
+Object=1
+1721
+end boundary
+curve
+code=36
+name=c36
+point=1
+0 150
+end curve
+boundary=2
+code=36
+name=b36
+Check_Water_Level=0
+boundary curve=36
+Object=1
+1722
+end boundary
+curve
+code=37
+name=c37
+point=1
+0 150
+end curve
+boundary=2
+code=37
+name=b37
+Check_Water_Level=0
+boundary curve=37
+Object=1
+1723
+end boundary
