@@ -1,0 +1,3 @@
+material,K0_m_per_s,thermal_conductivity_W_per_m_K,heat_capacity_J_per_m3_K,porosity,aperture_m,gamma_per_K
+matrix,1e-06,2.5,2500000.0,0.2,,0.02
+fracture,0.0001,0.6,4180000.0,1.0,0.01,0.02

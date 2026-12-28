@@ -1,0 +1,60 @@
+{
+  "case": "TH_80_1250",
+  "method": "SBFEM-DFM",
+  "out_of_plane_thickness_m": 1,
+  "mesh": {
+    "node_ids": "One-based, increasing in x first, then y. Both fields share the same nodes.",
+    "matrix": "Six nodes counterclockwise from the lower left, with midpoints on both vertical edges. Piecewise linear interpolation on the boundary.",
+    "fracture": "Two nodes ordered in increasing x on y = 0 m. Head and temperature are continuous across the interface.",
+    "matrix_face_Gauss_order": 5,
+    "nodes": 13041,
+    "matrix_elements": 6400,
+    "fracture_elements": 80,
+    "total_dofs": 26082
+  },
+  "physics": {
+    "flow": "Quasi-steady Darcy flow",
+    "heat": "Transient storage, conduction and advection",
+    "reference_temperature_C": 20,
+    "water_heat_capacity_J_per_m3_K": 4180000.0,
+    "conductivity_law": "K(T) = K0 * exp(gamma * (T - 20)), with T in degrees Celsius.",
+    "aperture": "Multiply fracture storage, conduction and hydraulic conductivity by the aperture once.",
+    "porosity": "The heat capacities in materials.csv are bulk values. Use them directly."
+  },
+  "boundary": "Interpolate linearly in time. Prescribe head and temperature at the left and right edges, including corners and fracture tips. The top and bottom edges have zero normal water and heat flux.",
+  "time": {
+    "start_s": 0,
+    "end_s": 200000,
+    "step_s": 1250,
+    "steps": 160,
+    "heat_scheme": "Backward Euler"
+  },
+  "iteration": {
+    "type": "Picard",
+    "maximum_iterations": 30,
+    "max_temperature_update_tolerance_K": 1e-08,
+    "water_and_heat_balance_tolerance": 1e-07
+  },
+  "outputs": {
+    "probes": {
+      "F": {
+        "node_id": 6521,
+        "x_m": 0.5,
+        "y_m": 0.0
+      },
+      "M": {
+        "node_id": 9761,
+        "x_m": 0.5,
+        "y_m": 0.25
+      }
+    },
+    "sampling_grid": "21 by 21 points, including the boundary, spaced by 0.05 m in both directions.",
+    "snapshot_times_s": [
+      50000,
+      100000,
+      150000,
+      200000
+    ],
+    "full_nodal_output_s": 200000
+  }
+}
