@@ -1,0 +1,76 @@
+seepage model=1
+code=1
+name=layer_A
+kx=1e-06
+ky=1e-06
+kz=1e-06
+cs=0
+cd=1
+end seepage model
+seepage model=1
+code=2
+name=layer_B
+kx=1e-07
+ky=1e-07
+kz=1e-07
+cs=0
+cd=1
+end seepage model
+seepage model=1
+code=3
+name=layer_C
+kx=1e-08
+ky=1e-08
+kz=1e-08
+cs=0
+cd=1
+end seepage model
+seepage model=1
+code=4
+name=curtain
+kx=1e-10
+ky=1e-10
+kz=1e-10
+cs=0
+cd=1
+end seepage model
+seepage model=1001
+code=1001
+name=fracture_1001
+b=0.0005
+k=0.01
+cs=0
+custom options=0
+end seepage model
+seepage model=1001
+code=1002
+name=fracture_1002
+b=0.0005
+k=0.01
+cs=0
+custom options=0
+end seepage model
+seepage model=1001
+code=1003
+name=fracture_1003
+b=0.0005
+k=0.01
+cs=0
+custom options=0
+end seepage model
+seepage model=1001
+code=1004
+name=fracture_1004
+b=0.0005
+k=0.01
+cs=0
+custom options=0
+end seepage model
+seepage model=1001
+code=1100
+name=fracture_1100
+b=0.0005
+k=1e-10
+cs=0
+custom options=0
+end seepage model
